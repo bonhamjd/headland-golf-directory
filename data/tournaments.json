@@ -1,0 +1,3830 @@
+[
+{
+"id": "NE-0001",
+"name": "Wild Horse Spring Classic One-Man",
+"start": "2026-04-12",
+"end": "2026-04-12",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"1 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0002",
+"name": "NJG Spring Junior Series: Azalea (Girls)",
+"start": "2026-04-18",
+"end": "2026-04-18",
+"course_ids": [
+"C-NE-0191"
+],
+"town": "York",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors",
+"Women"
+]
+},
+{
+"id": "NE-0003",
+"name": "1-Person Scramble (Lake Ridge)",
+"start": "2026-04-19",
+"end": "2026-04-19",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"1 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0004",
+"name": "Holdrege CC 2-Person Scramble",
+"start": "2026-04-25",
+"end": "2026-04-25",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0005",
+"name": "Nebraska Panhandle GA 3P Best Ball (Rolling Green)",
+"start": "2026-04-25",
+"end": "2026-04-25",
+"course_ids": [
+"C-NE-0149"
+],
+"town": "Morrill",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Best Ball",
+"3 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0006",
+"name": "NJG Spring Junior Series: Juniper (Girls)",
+"start": "2026-04-25",
+"end": "2026-04-25",
+"course_ids": [
+"C-NE-0070"
+],
+"town": "Nebraska City",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors",
+"Women"
+]
+},
+{
+"id": "NE-0007",
+"name": "2026 Greater Omaha CBMC Golf Tournament",
+"start": "2026-04-27",
+"end": "2026-04-27",
+"course_ids": [
+"C-NE-0136"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0008",
+"name": "Nebraska Mid-Amateur Match Play Championship",
+"start": "2026-04-27",
+"end": "2026-10-01",
+"course_ids": [
+"C-NE-0074"
+],
+"town": "Omaha",
+"team_size": 1,
+"fee": 100,
+"fee_per": "Person",
+"tags": [
+"Match Play",
+"1 Person",
+"Season Long"
+]
+},
+{
+"id": "NE-0009",
+"name": "Lake Ridge Glow Ball 2-Person Scramble (Spring)",
+"start": "2026-05-01",
+"end": "2026-05-01",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0010",
+"name": "Nebraska Panhandle GA Spring Classic 4M Scramble",
+"start": "2026-05-01",
+"end": "2026-05-03",
+"course_ids": [
+"C-NE-0115"
+],
+"town": "Gering",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"Three Day"
+]
+},
+{
+"id": "NE-0011",
+"name": "NJG Spring Junior Series: Magnolia (Girls)",
+"start": "2026-05-02",
+"end": "2026-05-02",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors",
+"Women"
+]
+},
+{
+"id": "NE-0012",
+"name": "The Homesteader",
+"start": "2026-05-02",
+"end": "2026-05-03",
+"course_ids": [
+"C-NE-0015"
+],
+"town": "Beatrice",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day"
+]
+},
+{
+"id": "NE-0013",
+"name": "U.S. Open Local Qualifying",
+"start": "2026-05-06",
+"end": "2026-05-06",
+"course_ids": [
+"C-NE-0125"
+],
+"town": "Omaha",
+"team_size": 1,
+"fee": 200,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"One Day",
+"Qualifier"
+]
+},
+{
+"id": "NE-0014",
+"name": "Nebraska Four-Ball Championship",
+"start": "2026-05-08",
+"end": "2026-05-09",
+"course_ids": [
+"C-NE-0137"
+],
+"town": "Valentine",
+"team_size": 2,
+"fee": 400,
+"fee_per": "Team",
+"tags": [
+"Best Ball",
+"Stroke Play",
+"2 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0015",
+"name": "Hebron Country Club 1-Couple Scramble",
+"start": "2026-05-10",
+"end": "2026-05-10",
+"course_ids": [
+"C-NE-0076"
+],
+"town": "Hebron",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Couples",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0016",
+"name": "Nebraska Women's Pinehurst (NWAGA)",
+"start": "2026-05-12",
+"end": "2026-05-13",
+"course_ids": [
+"C-NE-0123"
+],
+"town": "Oakland",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"Two Day",
+"Women"
+]
+},
+{
+"id": "NE-0017",
+"name": "Nebraska Panhandle GA Two Couple Scramble",
+"start": "2026-05-17",
+"end": "2026-05-17",
+"course_ids": [
+"C-NE-0035"
+],
+"town": "Ogallala",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Couples",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0018",
+"name": "Omaha Country Club Senior-Junior (Nebraska PGA)",
+"start": "2026-05-18",
+"end": "2026-05-18",
+"course_ids": [
+"C-NE-0125"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"PGA Section"
+]
+},
+{
+"id": "NE-0019",
+"name": "Nebraska Panhandle GA 3P Yellow Ball",
+"start": "2026-05-23",
+"end": "2026-05-23",
+"course_ids": [
+"C-NE-0027"
+],
+"town": "Bayard",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"3 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0020",
+"name": "Nebraska Panhandle GA CSC Classic 4P Scramble",
+"start": "2026-05-23",
+"end": "2026-05-24",
+"course_ids": [
+"C-NE-0144"
+],
+"town": "Chadron",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0021",
+"name": "Nebraska Panhandle GA Western NE Elite Fundraiser",
+"start": "2026-05-23",
+"end": "2026-05-23",
+"course_ids": [
+"C-NE-0154"
+],
+"town": "Mitchell",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0022",
+"name": "Superintendents Revenge 2-Person Scramble (Jackrabbit Run)",
+"start": "2026-05-23",
+"end": "2026-05-23",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0023",
+"name": "Superior Country Club 1-Person Scramble",
+"start": "2026-05-24",
+"end": "2026-05-24",
+"course_ids": [
+"C-NE-0168"
+],
+"town": "Superior",
+"team_size": 1,
+"fee": 40,
+"fee_per": "Person",
+"tags": [
+"Scramble",
+"1 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0024",
+"name": "Wayne CC Men's Open",
+"start": "2026-05-24",
+"end": "2026-05-24",
+"course_ids": [
+"C-NE-0180"
+],
+"town": "Wayne",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0025",
+"name": "Wild Horse Memorial Day Scramble",
+"start": "2026-05-25",
+"end": "2026-05-25",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"One Day"
+]
+},
+{
+"id": "NE-0026",
+"name": "NSAA Boys' State High School Golf Class A",
+"start": "2026-05-27",
+"end": "2026-05-28",
+"course_ids": [
+"C-NE-0111"
+],
+"town": "Kearney",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"High School"
+]
+},
+{
+"id": "NE-0027",
+"name": "NSAA Boys' State High School Golf Class B",
+"start": "2026-05-27",
+"end": "2026-05-28",
+"course_ids": [
+"C-NE-0155"
+],
+"town": "Scottsbluff",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"High School"
+]
+},
+{
+"id": "NE-0028",
+"name": "NSAA Boys' State High School Golf Class C",
+"start": "2026-05-27",
+"end": "2026-05-28",
+"course_ids": [
+"C-NE-0092"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"High School"
+]
+},
+{
+"id": "NE-0029",
+"name": "NSAA Boys' State High School Golf Class D",
+"start": "2026-05-27",
+"end": "2026-05-28",
+"course_ids": [
+"C-NE-0140"
+],
+"town": "Columbus",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"High School"
+]
+},
+{
+"id": "NE-0030",
+"name": "American Legion Riders 4-Person Scramble",
+"start": "2026-05-30",
+"end": "2026-05-30",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0031",
+"name": "Fremont Invitational",
+"start": "2026-05-30",
+"end": "2026-05-31",
+"course_ids": [
+"C-NE-0065"
+],
+"town": "Fremont",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day"
+]
+},
+{
+"id": "NE-0032",
+"name": "Nebraska Panhandle GA 2P Best Ball (Rolling Green)",
+"start": "2026-05-30",
+"end": "2026-05-30",
+"course_ids": [
+"C-NE-0149"
+],
+"town": "Morrill",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Best Ball",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0033",
+"name": "Nebraska Senior PGA Professional Championship",
+"start": "2026-06-01",
+"end": "2026-06-02",
+"course_ids": [
+"C-NE-0158"
+],
+"town": "Omaha",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"1 Person",
+"Two Day",
+"Seniors",
+"Pros Only",
+"PGA Section"
+]
+},
+{
+"id": "NE-0034",
+"name": "NJG Kearney Junior Classic",
+"start": "2026-06-01",
+"end": "2026-06-02",
+"course_ids": [
+"C-NE-0098",
+"C-NE-0111"
+],
+"town": "Kearney",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0035",
+"name": "Nebraska Women's Amateur Championship",
+"start": "2026-06-02",
+"end": "2026-06-04",
+"course_ids": [
+"C-NE-0107"
+],
+"town": "Hastings",
+"team_size": 1,
+"fee": 175,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Three Day",
+"Women"
+]
+},
+{
+"id": "NE-0036",
+"name": "Nebraska Women's Senior Amateur Championship",
+"start": "2026-06-02",
+"end": "2026-06-03",
+"course_ids": [
+"C-NE-0107"
+],
+"town": "Hastings",
+"team_size": 1,
+"fee": 150,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Two Day",
+"Seniors",
+"Women"
+]
+},
+{
+"id": "NE-0037",
+"name": "NJG Summit Series #1",
+"start": "2026-06-05",
+"end": "2026-06-05",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0038",
+"name": "Superior Country Club 2026 3-Man Scramble",
+"start": "2026-06-05",
+"end": "2026-06-07",
+"course_ids": [
+"C-NE-0168"
+],
+"town": "Superior",
+"team_size": 3,
+"fee": 480,
+"fee_per": "Team",
+"tags": [
+"Scramble",
+"3 Person",
+"Three Day",
+"Calcutta"
+]
+},
+{
+"id": "NE-0039",
+"name": "Village Roots Golf Tournament",
+"start": "2026-06-05",
+"end": "2026-06-05",
+"course_ids": [
+"C-NE-0129"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0040",
+"name": "Allen Capital Group Championship",
+"start": "2026-06-06",
+"end": "2026-06-07",
+"course_ids": [
+"C-NE-0147"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day"
+]
+},
+{
+"id": "NE-0041",
+"name": "Bud Open Memorial 2-Person Scramble",
+"start": "2026-06-06",
+"end": "2026-06-06",
+"course_ids": [
+"C-NE-0127"
+],
+"town": "Oshkosh",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0042",
+"name": "Dereon Betancur Memorial 3-Person Scramble",
+"start": "2026-06-06",
+"end": "2026-06-06",
+"course_ids": [
+"C-NE-0154"
+],
+"town": "Mitchell",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"3 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0043",
+"name": "Drover's 2-Man Scramble",
+"start": "2026-06-06",
+"end": "2026-06-07",
+"course_ids": [
+"C-NE-0035"
+],
+"town": "Ogallala",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0044",
+"name": "Kimball Longhorns Red & White Classic",
+"start": "2026-06-06",
+"end": "2026-06-06",
+"course_ids": [
+"C-NE-0061"
+],
+"town": "Kimball",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0045",
+"name": "Nebraska Panhandle GA Couples",
+"start": "2026-06-06",
+"end": "2026-06-07",
+"course_ids": [
+"C-NE-0144"
+],
+"town": "Chadron",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Couples",
+"2 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0046",
+"name": "Northwest High School Golf Fundraiser",
+"start": "2026-06-06",
+"end": "2026-06-06",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"High School",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0047",
+"name": "Runza Best Ball",
+"start": "2026-06-06",
+"end": "2026-06-07",
+"course_ids": [
+"C-NE-0155"
+],
+"town": "Scottsbluff",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Best Ball",
+"Two Day"
+]
+},
+{
+"id": "NE-0048",
+"name": "Team Up For a Cure",
+"start": "2026-06-06",
+"end": "2026-06-06",
+"course_ids": [
+"C-NE-0159"
+],
+"town": "Alliance",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0049",
+"name": "Wagon Wheel 4-Person Modified Scramble",
+"start": "2026-06-06",
+"end": "2026-06-06",
+"course_ids": [
+"C-NE-0131"
+],
+"town": "Hyannis",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0050",
+"name": "Banner County Schools Fundraiser",
+"start": "2026-06-07",
+"end": "2026-06-07",
+"course_ids": [
+"C-NE-0148"
+],
+"town": "Scottsbluff",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0051",
+"name": "Indian Trails Country Club 2-Man Scramble",
+"start": "2026-06-07",
+"end": "2026-06-07",
+"course_ids": [
+"C-NE-0091"
+],
+"town": "Beemer",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0052",
+"name": "NE Rural Health 4-Person Scramble",
+"start": "2026-06-08",
+"end": "2026-06-08",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0053",
+"name": "Nebraska Girls' Amateur Championship",
+"start": "2026-06-08",
+"end": "2026-06-10",
+"course_ids": [
+"C-NE-0123"
+],
+"town": "Oakland",
+"team_size": 1,
+"fee": 125,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Three Day",
+"Juniors",
+"Women"
+]
+},
+{
+"id": "NE-0054",
+"name": "Nebraska Junior Amateur Championship",
+"start": "2026-06-08",
+"end": "2026-06-10",
+"course_ids": [
+"C-NE-0123"
+],
+"town": "Oakland",
+"team_size": 1,
+"fee": 125,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Three Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0055",
+"name": "U.S. Senior Open Final Qualifying",
+"start": "2026-06-09",
+"end": "2026-06-09",
+"course_ids": [
+"C-NE-0158"
+],
+"town": "Omaha",
+"team_size": 1,
+"fee": 200,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"One Day",
+"Seniors",
+"Qualifier"
+]
+},
+{
+"id": "NE-0056",
+"name": "Quail Run 2 Lady Scramble",
+"start": "2026-06-12",
+"end": "2026-06-12",
+"course_ids": [
+"C-NE-0140"
+],
+"town": "Columbus",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0057",
+"name": "Sky Divers 4-Person Scramble",
+"start": "2026-06-12",
+"end": "2026-06-12",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0058",
+"name": "Beatrice CC Ladies Invitational Tournament",
+"start": "2026-06-13",
+"end": "2026-06-13",
+"course_ids": [
+"C-NE-0015"
+],
+"town": "Beatrice",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0059",
+"name": "Dane Creek Golf Club 3-Man",
+"start": "2026-06-13",
+"end": "2026-06-13",
+"course_ids": [
+"C-NE-0126"
+],
+"town": "Ord",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"3 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0060",
+"name": "Knights of Columbus 3-Man Scramble (Ord)",
+"start": "2026-06-13",
+"end": "2026-06-14",
+"course_ids": [],
+"town": "Ord",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"3 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0061",
+"name": "Members Remembered 4-Person Scramble",
+"start": "2026-06-13",
+"end": "2026-06-13",
+"course_ids": [
+"C-NE-0013"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0062",
+"name": "Millard North Football Fundraiser",
+"start": "2026-06-13",
+"end": "2026-06-13",
+"course_ids": [
+"C-NE-0114"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0063",
+"name": "Plattsmouth Wrestlers 4-Person Scramble",
+"start": "2026-06-13",
+"end": "2026-06-13",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0064",
+"name": "Teammates Golf Tournament (Calamus)",
+"start": "2026-06-13",
+"end": "2026-06-13",
+"course_ids": [
+"C-NE-0020"
+],
+"town": "Burwell",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0065",
+"name": "Pender Open",
+"start": "2026-06-14",
+"end": "2026-06-14",
+"course_ids": [
+"C-NE-0176"
+],
+"town": "Pender",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0066",
+"name": "Nebraska Junior PGA Championship (14-18)",
+"start": "2026-06-15",
+"end": "2026-06-16",
+"course_ids": [
+"C-NE-0015"
+],
+"town": "Beatrice",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"1 Person",
+"Two Day",
+"Juniors",
+"PGA Section"
+]
+},
+{
+"id": "NE-0067",
+"name": "Lake Ridge Junior Classic",
+"start": "2026-06-16",
+"end": "2026-06-20",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Five Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0068",
+"name": "Nebraska Cup Matches",
+"start": "2026-06-16",
+"end": "2026-06-16",
+"course_ids": [
+"C-NE-0108"
+],
+"town": "Gretna",
+"team_size": 12,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Team of 12",
+"One Day",
+"Invite Only"
+]
+},
+{
+"id": "NE-0069",
+"name": "Nebraska Women's Four-Ball Championship (NWAGA)",
+"start": "2026-06-16",
+"end": "2026-06-17",
+"course_ids": [
+"C-NE-0171"
+],
+"town": "Niobrara",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Best Ball",
+"2 Person",
+"Two Day",
+"Women"
+]
+},
+{
+"id": "NE-0070",
+"name": "NJG Central Nebraska Junior Amateur",
+"start": "2026-06-18",
+"end": "2026-06-19",
+"course_ids": [
+"C-NE-0107",
+"C-NE-0147"
+],
+"town": "Hastings / Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0071",
+"name": "Franklin Senior Invite 3-Man Scramble",
+"start": "2026-06-19",
+"end": "2026-06-19",
+"course_ids": [
+"C-NE-0063"
+],
+"town": "Franklin",
+"team_size": 3,
+"fee": 180,
+"fee_per": "Team",
+"tags": [
+"Scramble",
+"3 Person",
+"One Day",
+"Seniors"
+]
+},
+{
+"id": "NE-0072",
+"name": "Nebraska Senior Amateur (Landmand listing)",
+"start": "2026-06-19",
+"end": "2026-06-20",
+"course_ids": [
+"C-NE-0103"
+],
+"town": "Homer",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Seniors"
+]
+},
+{
+"id": "NE-0073",
+"name": "Allison Welch Fundraiser 4-Person Scramble",
+"start": "2026-06-20",
+"end": "2026-06-20",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0074",
+"name": "HPS Foundation 4-Person Scramble",
+"start": "2026-06-20",
+"end": "2026-06-20",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0075",
+"name": "Oakland June Open",
+"start": "2026-06-20",
+"end": "2026-06-20",
+"course_ids": [
+"C-NE-0123"
+],
+"town": "Oakland",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0076",
+"name": "Opportune Acres Fundraiser 4-Person Scramble",
+"start": "2026-06-20",
+"end": "2026-06-20",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0077",
+"name": "Fathers Day 2-Person Scramble (Lake Ridge)",
+"start": "2026-06-21",
+"end": "2026-06-21",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0078",
+"name": "Golf Fore The Troops Pro-Am",
+"start": "2026-06-22",
+"end": "2026-06-22",
+"course_ids": [
+"C-NE-0186"
+],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Pro-Am",
+"PGA Section"
+]
+},
+{
+"id": "NE-0079",
+"name": "Nebraska Match Play Championship",
+"start": "2026-06-22",
+"end": "2026-06-26",
+"course_ids": [
+"C-NE-0122"
+],
+"town": "Omaha",
+"team_size": 1,
+"fee": 200,
+"fee_per": "Person",
+"tags": [
+"Match Play",
+"1 Person",
+"Five Day"
+]
+},
+{
+"id": "NE-0080",
+"name": "NJG Big O Junior Classic",
+"start": "2026-06-22",
+"end": "2026-06-23",
+"course_ids": [
+"C-NE-0017",
+"C-NE-0114"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0081",
+"name": "U.S. Girls' Junior Qualifying",
+"start": "2026-06-22",
+"end": "2026-06-22",
+"course_ids": [
+"C-NE-0049"
+],
+"town": "Columbus",
+"team_size": 1,
+"fee": 150,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"One Day",
+"Juniors",
+"Women",
+"Qualifier"
+]
+},
+{
+"id": "NE-0082",
+"name": "Lake Ridge 9-Hole Junior Tournament",
+"start": "2026-06-23",
+"end": "2026-06-23",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0083",
+"name": "NJG Summit Series #2",
+"start": "2026-06-24",
+"end": "2026-06-25",
+"course_ids": [],
+"town": "",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0084",
+"name": "Arc of Central Nebraska 2-Lady Scramble",
+"start": "2026-06-26",
+"end": "2026-06-26",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0085",
+"name": "Larry Taylor Memorial (Wild Horse)",
+"start": "2026-06-26",
+"end": "2026-06-26",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0086",
+"name": "Lincoln Men's & Senior City Amateur",
+"start": "2026-06-26",
+"end": "2026-06-28",
+"course_ids": [
+"C-NE-0089"
+],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Three Day",
+"Seniors"
+]
+},
+{
+"id": "NE-0087",
+"name": "Nebraska Junior PGA Championship (13U)",
+"start": "2026-06-26",
+"end": "2026-06-26",
+"course_ids": [
+"C-NE-0096"
+],
+"town": "Lincoln",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"1 Person",
+"One Day",
+"Juniors",
+"PGA Section"
+]
+},
+{
+"id": "NE-0088",
+"name": "Couple Make It Rain Couple Scramble",
+"start": "2026-06-27",
+"end": "2026-06-27",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Couples",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0089",
+"name": "2 Person Frenzy 9/9/9",
+"start": "2026-06-29",
+"end": "2026-06-30",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0090",
+"name": "Nebraska PGA Pro-Assistant Championship",
+"start": "2026-06-29",
+"end": "2026-06-29",
+"course_ids": [
+"C-NE-0133"
+],
+"town": "Valley",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"One Day",
+"Pros Only",
+"PGA Section"
+]
+},
+{
+"id": "NE-0091",
+"name": "NJG Summit Series #3",
+"start": "2026-06-29",
+"end": "2026-06-30",
+"course_ids": [
+"C-NE-0180",
+"C-NE-0117"
+],
+"town": "Wayne / Norfolk",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0092",
+"name": "U.S. Junior Amateur Qualifying",
+"start": "2026-07-01",
+"end": "2026-07-01",
+"course_ids": [
+"C-NE-0015"
+],
+"town": "Beatrice",
+"team_size": 1,
+"fee": 150,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"One Day",
+"Juniors",
+"Qualifier"
+]
+},
+{
+"id": "NE-0093",
+"name": "Tregaron Couples Event",
+"start": "2026-07-04",
+"end": "2026-07-04",
+"course_ids": [
+"C-NE-0175"
+],
+"town": "Bellevue",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Couples",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0094",
+"name": "Firethorn Pro-3Am",
+"start": "2026-07-06",
+"end": "2026-07-06",
+"course_ids": [
+"C-NE-0059"
+],
+"town": "Lincoln",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"4 Person",
+"One Day",
+"Pro-Am",
+"PGA Section"
+]
+},
+{
+"id": "NE-0095",
+"name": "NWAGA Bobbie Hopp Challenge",
+"start": "2026-07-06",
+"end": "2026-07-07",
+"course_ids": [
+"C-NE-0191"
+],
+"town": "York",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Women"
+]
+},
+{
+"id": "NE-0096",
+"name": "Nebraska Girls' Match Play Championship",
+"start": "2026-07-07",
+"end": "2026-07-09",
+"course_ids": [
+"C-NE-0065"
+],
+"town": "Fremont",
+"team_size": 1,
+"fee": 100,
+"fee_per": "Person",
+"tags": [
+"Match Play",
+"1 Person",
+"Three Day",
+"Juniors",
+"Women"
+]
+},
+{
+"id": "NE-0097",
+"name": "Nebraska Junior Match Play Championship",
+"start": "2026-07-07",
+"end": "2026-07-10",
+"course_ids": [
+"C-NE-0065"
+],
+"town": "Fremont",
+"team_size": 1,
+"fee": 100,
+"fee_per": "Person",
+"tags": [
+"Match Play",
+"1 Person",
+"Four Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0098",
+"name": "IAPMO Trades Scholarship Tournament",
+"start": "2026-07-10",
+"end": "2026-07-10",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0099",
+"name": "Wild Horse Member-Guest",
+"start": "2026-07-10",
+"end": "2026-07-12",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"Three Day",
+"Member-Guest"
+]
+},
+{
+"id": "NE-0100",
+"name": "2nd Annual Small City Slicers Scramble",
+"start": "2026-07-11",
+"end": "2026-07-11",
+"course_ids": [
+"C-NE-0140"
+],
+"town": "Columbus",
+"team_size": 4,
+"fee": 400,
+"fee_per": "Team",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0101",
+"name": "Burwell/Livestock Market Golf Tournament",
+"start": "2026-07-11",
+"end": "2026-07-11",
+"course_ids": [
+"C-NE-0020"
+],
+"town": "Burwell",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0102",
+"name": "Haymaker Open",
+"start": "2026-07-11",
+"end": "2026-07-12",
+"course_ids": [
+"C-NE-0034"
+],
+"town": "Cozad",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"1 Person",
+"Two Day",
+"Calcutta"
+]
+},
+{
+"id": "NE-0103",
+"name": "Hebron Country Club 2-Man",
+"start": "2026-07-11",
+"end": "2026-07-12",
+"course_ids": [
+"C-NE-0076"
+],
+"town": "Hebron",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0104",
+"name": "Holdrege CC 2 Lady Scramble",
+"start": "2026-07-11",
+"end": "2026-07-11",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0105",
+"name": "Indian Creek Invitational",
+"start": "2026-07-11",
+"end": "2026-07-12",
+"course_ids": [
+"C-NE-0069"
+],
+"town": "Elkhorn",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day"
+]
+},
+{
+"id": "NE-0106",
+"name": "Oakland GC 2-Person Invitational",
+"start": "2026-07-11",
+"end": "2026-07-12",
+"course_ids": [
+"C-NE-0123"
+],
+"town": "Oakland",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0107",
+"name": "Tecumseh Country Club Couples Event",
+"start": "2026-07-11",
+"end": "2026-07-11",
+"course_ids": [
+"C-NE-0172"
+],
+"town": "Tecumseh",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Couples",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0108",
+"name": "Harris Golf Cars Landmand Pro-3Am",
+"start": "2026-07-13",
+"end": "2026-07-13",
+"course_ids": [
+"C-NE-0103"
+],
+"town": "Homer",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"4 Person",
+"One Day",
+"Pro-Am",
+"PGA Section"
+]
+},
+{
+"id": "NE-0109",
+"name": "NJG Capital City Championship",
+"start": "2026-07-13",
+"end": "2026-07-14",
+"course_ids": [
+"C-NE-0082",
+"C-NE-0110"
+],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0110",
+"name": "Nebraska Senior Amateur Championship",
+"start": "2026-07-14",
+"end": "2026-07-15",
+"course_ids": [
+"C-NE-0171"
+],
+"town": "Niobrara",
+"team_size": 1,
+"fee": 200,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Two Day",
+"Seniors"
+]
+},
+{
+"id": "NE-0111",
+"name": "NJG Summit Series #4",
+"start": "2026-07-16",
+"end": "2026-07-16",
+"course_ids": [
+"C-NE-0009"
+],
+"town": "Ashland",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0112",
+"name": "Grand Island Regional Medical Center Foundation Fundraiser",
+"start": "2026-07-17",
+"end": "2026-07-17",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0113",
+"name": "Conestoga Booster Club 4-Person Scramble",
+"start": "2026-07-18",
+"end": "2026-07-18",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0114",
+"name": "Teammates Golf Tournament (Wild Horse)",
+"start": "2026-07-18",
+"end": "2026-07-18",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0115",
+"name": "Nebraska Women's Match Play Championship",
+"start": "2026-07-20",
+"end": "2026-07-23",
+"course_ids": [
+"C-NE-0191"
+],
+"town": "York",
+"team_size": 1,
+"fee": 150,
+"fee_per": "Person",
+"tags": [
+"Match Play",
+"1 Person",
+"Four Day",
+"Women"
+]
+},
+{
+"id": "NE-0116",
+"name": "NWAGA Pro+3 Lady Jamboree",
+"start": "2026-07-20",
+"end": "2026-07-20",
+"course_ids": [
+"C-NE-0024"
+],
+"town": "Omaha",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"4 Person",
+"One Day",
+"Women",
+"Pro-Am"
+]
+},
+{
+"id": "NE-0117",
+"name": "NJG Summit Series #5",
+"start": "2026-07-21",
+"end": "2026-07-22",
+"course_ids": [],
+"town": "",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0118",
+"name": "U.S. Senior Amateur Qualifying",
+"start": "2026-07-21",
+"end": "2026-07-21",
+"course_ids": [
+"C-NE-0065"
+],
+"town": "Fremont",
+"team_size": 1,
+"fee": 190,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"One Day",
+"Seniors",
+"Qualifier"
+]
+},
+{
+"id": "NE-0119",
+"name": "NJG Summit Series #6",
+"start": "2026-07-23",
+"end": "2026-07-23",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0120",
+"name": "St. Jude Fundraiser (Crandall Creek)",
+"start": "2026-07-24",
+"end": "2026-07-24",
+"course_ids": [
+"C-NE-0035"
+],
+"town": "Ogallala",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0121",
+"name": "Big Cup 8 Inch Cup Tournament",
+"start": "2026-07-25",
+"end": "2026-07-25",
+"course_ids": [
+"C-NE-0116"
+],
+"town": "Axtell",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0122",
+"name": "Mayor's Cup 2 Day Championship Event",
+"start": "2026-07-25",
+"end": "2026-07-26",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day"
+]
+},
+{
+"id": "NE-0123",
+"name": "Nebraska PGA Professional Championship",
+"start": "2026-07-27",
+"end": "2026-07-28",
+"course_ids": [
+"C-NE-0084"
+],
+"town": "Lincoln",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"1 Person",
+"Two Day",
+"Pros Only",
+"PGA Section"
+]
+},
+{
+"id": "NE-0124",
+"name": "Nebraska Amateur Championship",
+"start": "2026-07-28",
+"end": "2026-07-31",
+"course_ids": [
+"C-NE-0117"
+],
+"town": "Norfolk",
+"team_size": 1,
+"fee": 200,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Four Day"
+]
+},
+{
+"id": "NE-0125",
+"name": "Good Life Rescue Fundraiser 4-Person Scramble",
+"start": "2026-08-01",
+"end": "2026-08-01",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0126",
+"name": "Holdrege 2-Couple Scramble",
+"start": "2026-08-01",
+"end": "2026-08-01",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Couples",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0127",
+"name": "Lake Ridge Ladies Invitational 2-Person Scramble",
+"start": "2026-08-01",
+"end": "2026-08-01",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0128",
+"name": "Wild Horse Club Championship",
+"start": "2026-08-01",
+"end": "2026-08-02",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day"
+]
+},
+{
+"id": "NE-0129",
+"name": "Elkhorn Valley Tournament",
+"start": "2026-08-02",
+"end": "2026-08-02",
+"course_ids": [
+"C-NE-0048"
+],
+"town": "Hooper",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0130",
+"name": "The Heartbeat at Landmand",
+"start": "2026-08-02",
+"end": "2026-08-05",
+"course_ids": [
+"C-NE-0103"
+],
+"town": "Homer",
+"team_size": 2,
+"fee": 7000,
+"fee_per": "Team",
+"tags": [
+"2 Person",
+"Four Day"
+]
+},
+{
+"id": "NE-0131",
+"name": "NJG Championship",
+"start": "2026-08-03",
+"end": "2026-08-03",
+"course_ids": [
+"C-NE-0141"
+],
+"town": "Ashland",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Juniors"
+]
+},
+{
+"id": "NE-0132",
+"name": "NWAGA 49ers Eclectic",
+"start": "2026-08-03",
+"end": "2026-08-04",
+"course_ids": [
+"C-NE-0092"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Women"
+]
+},
+{
+"id": "NE-0133",
+"name": "U.S. Mid-Amateur Qualifying",
+"start": "2026-08-03",
+"end": "2026-08-03",
+"course_ids": [
+"C-NE-0107"
+],
+"town": "Hastings",
+"team_size": 1,
+"fee": 190,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"One Day",
+"Qualifier"
+]
+},
+{
+"id": "NE-0134",
+"name": "GNSGA 2-Person Scramble (Holdrege)",
+"start": "2026-08-06",
+"end": "2026-08-06",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day",
+"Seniors"
+]
+},
+{
+"id": "NE-0135",
+"name": "Pinnacle Bank Championship presented by Woodhouse",
+"start": "2026-08-06",
+"end": "2026-08-09",
+"course_ids": [
+"C-NE-0069"
+],
+"town": "Elkhorn",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Four Day",
+"Pros Only",
+"Pro Tour"
+]
+},
+{
+"id": "NE-0136",
+"name": "Valentine Tournament (Aug 7)",
+"start": "2026-08-07",
+"end": "2026-08-07",
+"course_ids": [],
+"town": "Valentine",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0137",
+"name": "Ambassador Classic",
+"start": "2026-08-08",
+"end": "2026-08-08",
+"course_ids": [],
+"town": "North Platte",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date Unconfirmed"
+]
+},
+{
+"id": "NE-0138",
+"name": "Antelope Country Club Event",
+"start": "2026-08-08",
+"end": "2026-08-08",
+"course_ids": [
+"C-NE-0005"
+],
+"town": "Neligh",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date Unconfirmed"
+]
+},
+{
+"id": "NE-0139",
+"name": "Down the Hatch",
+"start": "2026-08-08",
+"end": "2026-08-08",
+"course_ids": [
+"C-NE-0082"
+],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date Unconfirmed"
+]
+},
+{
+"id": "NE-0140",
+"name": "Downs Memorial",
+"start": "2026-08-08",
+"end": "2026-08-08",
+"course_ids": [],
+"town": "Chadron",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date Unconfirmed"
+]
+},
+{
+"id": "NE-0141",
+"name": "Elks Club Scholarship Fundraiser Scramble",
+"start": "2026-08-08",
+"end": "2026-08-08",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0142",
+"name": "Hooper 2-Day 3-Man Scramble",
+"start": "2026-08-08",
+"end": "2026-08-08",
+"course_ids": [],
+"town": "Hooper",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"3 Person",
+"Two Day",
+"Date Unconfirmed"
+]
+},
+{
+"id": "NE-0143",
+"name": "Springview Glow-Ball Tournament",
+"start": "2026-08-08",
+"end": "2026-08-08",
+"course_ids": [],
+"town": "Springview",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date Unconfirmed"
+]
+},
+{
+"id": "NE-0144",
+"name": "Rarejul Memorial (Wild Horse)",
+"start": "2026-08-14",
+"end": "2026-08-14",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0145",
+"name": "3rd Annual Bonahoom Memorial Golf Tournament",
+"start": "2026-08-15",
+"end": "2026-08-15",
+"course_ids": [
+"C-NE-0161"
+],
+"town": "Hastings",
+"team_size": 4,
+"fee": 500,
+"fee_per": "Team",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0146",
+"name": "Calamus 2-Couple Alternating Shot Scramble",
+"start": "2026-08-15",
+"end": "2026-08-15",
+"course_ids": [
+"C-NE-0020"
+],
+"town": "Burwell",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Couples",
+"Alternate Shot",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0147",
+"name": "Ladies Scramble Tournament",
+"start": "2026-08-16",
+"end": "2026-08-16",
+"course_ids": [
+"C-NE-0161"
+],
+"town": "Hastings",
+"team_size": 4,
+"fee": 75,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0148",
+"name": "Nebraska PGA Team Championship",
+"start": "2026-08-17",
+"end": "2026-08-17",
+"course_ids": [
+"C-NE-0158"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"PGA Section"
+]
+},
+{
+"id": "NE-0149",
+"name": "Nebraska Mid-Amateur Championship",
+"start": "2026-08-21",
+"end": "2026-08-23",
+"course_ids": [
+"C-NE-0015"
+],
+"town": "Beatrice",
+"team_size": 1,
+"fee": 175,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Three Day"
+]
+},
+{
+"id": "NE-0150",
+"name": "Nebraska Small Town Heroes Golf Scramble",
+"start": "2026-08-22",
+"end": "2026-08-22",
+"course_ids": [
+"C-NE-0009"
+],
+"town": "Ashland",
+"team_size": 4,
+"fee": 500,
+"fee_per": "Team",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0151",
+"name": "Traci Prickett Memorial",
+"start": "2026-08-22",
+"end": "2026-08-22",
+"course_ids": [
+"C-NE-0020"
+],
+"town": "Burwell",
+"team_size": 3,
+"fee": 300,
+"fee_per": "Team",
+"tags": [
+"Scramble",
+"3 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0152",
+"name": "Bay Hills Men's 2-Person Shamble",
+"start": "2026-08-23",
+"end": "2026-08-23",
+"course_ids": [
+"C-NE-0013"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0153",
+"name": "NWAGA Scramble (Holdrege)",
+"start": "2026-08-24",
+"end": "2026-08-25",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Two Day",
+"Women"
+]
+},
+{
+"id": "NE-0154",
+"name": "Hillside 2-Person Scramble",
+"start": "2026-08-29",
+"end": "2026-08-29",
+"course_ids": [
+"C-NE-0085"
+],
+"town": "Sidney",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0155",
+"name": "Ryan Hitchler Memorial Fundraiser Scramble",
+"start": "2026-08-29",
+"end": "2026-08-29",
+"course_ids": [
+"C-NE-0095"
+],
+"town": "Grand Island",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0156",
+"name": "Labor Day 4 Person Scramble (Southern Hills)",
+"start": "2026-09-01",
+"end": "2026-09-01",
+"course_ids": [
+"C-NE-0161"
+],
+"town": "Hastings",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0157",
+"name": "Lake Ridge Glow Ball 2-Person Scramble (Fall)",
+"start": "2026-09-04",
+"end": "2026-09-04",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0158",
+"name": "Wayne CC Labor Day Tournament",
+"start": "2026-09-06",
+"end": "2026-09-06",
+"course_ids": [
+"C-NE-0180"
+],
+"town": "Wayne",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0159",
+"name": "Holdrege CC Labor Day 1 Person Scramble",
+"start": "2026-09-07",
+"end": "2026-09-07",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"1 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0160",
+"name": "Blue Cross and Blue Shield Nebraska Open",
+"start": "2026-09-11",
+"end": "2026-09-13",
+"course_ids": [
+"C-NE-0049"
+],
+"town": "Columbus",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Three Day",
+"PGA Section"
+]
+},
+{
+"id": "NE-0161",
+"name": "Hillside 3-Person Scramble",
+"start": "2026-09-11",
+"end": "2026-09-12",
+"course_ids": [
+"C-NE-0085"
+],
+"town": "Sidney",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"3 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0162",
+"name": "Bay Hills Ladies Invite 2-Person Scramble",
+"start": "2026-09-12",
+"end": "2026-09-12",
+"course_ids": [
+"C-NE-0013"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0163",
+"name": "Kyle Sorenson 4-Person Scramble",
+"start": "2026-09-12",
+"end": "2026-09-12",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0164",
+"name": "NebGolf Interclub Championship",
+"start": "2026-09-14",
+"end": "2026-09-14",
+"course_ids": [
+"C-NE-0185"
+],
+"town": "Gothenburg",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Invite Only"
+]
+},
+{
+"id": "NE-0165",
+"name": "Central Nebraska Senior Tournament (Calamus)",
+"start": "2026-09-15",
+"end": "2026-09-15",
+"course_ids": [
+"C-NE-0020"
+],
+"town": "Burwell",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Seniors",
+"Invite Only"
+]
+},
+{
+"id": "NE-0166",
+"name": "EMF Invite",
+"start": "2026-09-15",
+"end": "2026-09-15",
+"course_ids": [
+"C-NE-0066"
+],
+"town": "Friend",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0167",
+"name": "Nebraska Women's Mid-Amateur Championship",
+"start": "2026-09-16",
+"end": "2026-09-17",
+"course_ids": [
+"C-NE-0123"
+],
+"town": "Oakland",
+"team_size": 1,
+"fee": 150,
+"fee_per": "Person",
+"tags": [
+"Stroke Play",
+"1 Person",
+"Two Day",
+"Women"
+]
+},
+{
+"id": "NE-0168",
+"name": "Daegan Page Heros 4-Person Scramble",
+"start": "2026-09-18",
+"end": "2026-09-19",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"Two Day"
+]
+},
+{
+"id": "NE-0169",
+"name": "Superintendents Revenge 4-Person Scramble (Bay Hills)",
+"start": "2026-09-20",
+"end": "2026-09-20",
+"course_ids": [
+"C-NE-0013"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0170",
+"name": "Bluejay Invitational",
+"start": "2026-09-21",
+"end": "2026-09-22",
+"course_ids": [
+"C-NE-0158"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"College"
+]
+},
+{
+"id": "NE-0171",
+"name": "Fall Stampede at the Creek",
+"start": "2026-09-21",
+"end": "2026-09-22",
+"course_ids": [
+"C-NE-0069"
+],
+"town": "Elkhorn",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"College"
+]
+},
+{
+"id": "NE-0172",
+"name": "Cecil McKnight Charity Golf 4-Person Scramble",
+"start": "2026-09-26",
+"end": "2026-09-26",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day",
+"Fundraiser"
+]
+},
+{
+"id": "NE-0173",
+"name": "Hebron Country Club 2-Couple Scramble",
+"start": "2026-09-27",
+"end": "2026-09-27",
+"course_ids": [
+"C-NE-0076"
+],
+"town": "Hebron",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Couples",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0174",
+"name": "Nebraska Senior Match Play Championship",
+"start": "2026-09-28",
+"end": "2026-09-30",
+"course_ids": [
+"C-NE-0135"
+],
+"town": "Bellevue",
+"team_size": 1,
+"fee": 150,
+"fee_per": "Person",
+"tags": [
+"Match Play",
+"1 Person",
+"Three Day",
+"Seniors"
+]
+},
+{
+"id": "NE-0175",
+"name": "Nebraska PGA Cup Series Championship",
+"start": "2026-10-01",
+"end": "2026-10-01",
+"course_ids": [
+"C-NE-0082"
+],
+"town": "Lincoln",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Best Ball",
+"2 Person",
+"One Day",
+"PGA Section"
+]
+},
+{
+"id": "NE-0176",
+"name": "3rd Annual Nebraska Baseball Hall of Fame Floyd Colon Memorial Golf Tournament",
+"start": "2026-10-02",
+"end": "2026-10-02",
+"course_ids": [
+"C-NE-0082"
+],
+"town": "Lincoln",
+"team_size": 4,
+"fee": 500,
+"fee_per": "Team",
+"tags": [
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0177",
+"name": "Hillside Oktoberfest 4-Person Scramble",
+"start": "2026-10-03",
+"end": "2026-10-03",
+"course_ids": [
+"C-NE-0085"
+],
+"town": "Sidney",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0178",
+"name": "Fall Frenzy 4-Person Scramble (Bay Hills)",
+"start": "2026-10-04",
+"end": "2026-10-04",
+"course_ids": [
+"C-NE-0013"
+],
+"town": "Plattsmouth",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0179",
+"name": "RIP Tournament (Lake Ridge)",
+"start": "2026-10-04",
+"end": "2026-10-04",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day"
+]
+},
+{
+"id": "NE-0180",
+"name": "Wayne CC 4-Person Scramble",
+"start": "2026-10-04",
+"end": "2026-10-04",
+"course_ids": [
+"C-NE-0180"
+],
+"town": "Wayne",
+"team_size": 4,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"4 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0181",
+"name": "Nebraska Intercollegiate",
+"start": "2026-10-05",
+"end": "2026-10-06",
+"course_ids": [
+"C-NE-0023"
+],
+"town": "Cairo",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Stroke Play",
+"Two Day",
+"College",
+"Invite Only"
+]
+},
+{
+"id": "NE-0182",
+"name": "NWAGA Fund Day",
+"start": "2026-10-05",
+"end": "2026-10-05",
+"course_ids": [
+"C-NE-0065"
+],
+"town": "Fremont",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"One Day",
+"Women"
+]
+},
+{
+"id": "NE-0183",
+"name": "Big O Classic",
+"start": "2026-10-12",
+"end": "2026-10-13",
+"course_ids": [
+"C-NE-0122"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day"
+]
+},
+{
+"id": "NE-0184",
+"name": "NSAA Girls' State High School Golf (Classes A-C)",
+"start": "2026-10-12",
+"end": "2026-10-13",
+"course_ids": [],
+"town": "",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Two Day",
+"Women",
+"High School"
+]
+},
+{
+"id": "NE-0185",
+"name": "2027 U.S. Amateur Four-Ball Qualifying",
+"start": "2026-10-15",
+"end": "2026-10-15",
+"course_ids": [
+"C-NE-0069"
+],
+"town": "Elkhorn",
+"team_size": 2,
+"fee": 380,
+"fee_per": "Team",
+"tags": [
+"Best Ball",
+"2 Person",
+"One Day",
+"Qualifier"
+]
+},
+{
+"id": "NE-0186",
+"name": "Cross Country Tournament 2-Person Scramble",
+"start": "2026-10-18",
+"end": "2026-10-18",
+"course_ids": [
+"C-NE-0102"
+],
+"town": "Plattsmouth",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"2 Person",
+"One Day"
+]
+},
+{
+"id": "NE-0187",
+"name": "PGA Tour Q-School First Stage (Wilderness Ridge)",
+"start": "2026-10-20",
+"end": "2026-10-23",
+"course_ids": [
+"C-NE-0186"
+],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Stroke Play",
+"Four Day",
+"Qualifier"
+]
+},
+{
+"id": "NE-0188",
+"name": "14th Annual KVC Kids Classic Golf Tournament",
+"start": "",
+"end": "",
+"course_ids": [],
+"town": "",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0189",
+"name": "Birdie Bonanza",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0017"
+],
+"town": "Omaha",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0190",
+"name": "Cattail Calcutta",
+"start": "",
+"end": "",
+"course_ids": [],
+"town": "Clay Center",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Calcutta",
+"Date TBD"
+]
+},
+{
+"id": "NE-0191",
+"name": "Cattleman's Tournament",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0088"
+],
+"town": "Holdrege",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0192",
+"name": "Centura Hills 27-Hole Shootout",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0023"
+],
+"town": "Cairo",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0193",
+"name": "Columbus Classic",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0049"
+],
+"town": "Columbus",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0194",
+"name": "Facilities Championship Pro-Am (Indian Creek)",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0069"
+],
+"town": "Elkhorn",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Pro-Am",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0195",
+"name": "Flat Rock / Rivers Edge Tournament",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0146"
+],
+"town": "North Platte",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0196",
+"name": "Harris Golf Cars 27-Hole Pro-Am",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0174"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Pro-Am",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0197",
+"name": "Hastings Open",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0161",
+"C-NE-0107"
+],
+"town": "Hastings",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0198",
+"name": "Hilltop Member/Guest",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0049"
+],
+"town": "Columbus",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"Member-Guest",
+"Date TBD"
+]
+},
+{
+"id": "NE-0199",
+"name": "Iron Horse Tournament",
+"start": "",
+"end": "",
+"course_ids": [],
+"town": "Alliance",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0200",
+"name": "Lochland Country Club Event (undated mention)",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0107"
+],
+"town": "Hastings",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0201",
+"name": "Mustache Masters",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0174"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0202",
+"name": "Nebraska Assistant PGA Professional Championship",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0158"
+],
+"town": "Omaha",
+"team_size": 1,
+"fee": null,
+"fee_per": "",
+"tags": [
+"1 Person",
+"Pros Only",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0203",
+"name": "Nebraska PGA Facilities Championship",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0107"
+],
+"town": "Hastings",
+"team_size": 2,
+"fee": null,
+"fee_per": "",
+"tags": [
+"2 Person",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0204",
+"name": "Nebraska PGA Jr. League Section Championship",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0069"
+],
+"town": "Elkhorn",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Juniors",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0205",
+"name": "Nebraska PGA Match Play Championship",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0125"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Match Play",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0206",
+"name": "Nebraska PGA Pro-Am (Hillcrest)",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0084"
+],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Pro-Am",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0207",
+"name": "Nebraska PGA Qualifier for Pinnacle Bank Championship",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0082"
+],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Stroke Play",
+"PGA Section",
+"Qualifier",
+"Date TBD"
+]
+},
+{
+"id": "NE-0208",
+"name": "NEPGA Pro-Am (Oak Hills)",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0122"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Pro-Am",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0209",
+"name": "Oakley Pro/Pro/Pro",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0136"
+],
+"town": "Omaha",
+"team_size": 3,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Scramble",
+"Alternate Shot",
+"Best Ball",
+"3 Person",
+"Pros Only",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0210",
+"name": "PGA HOPE Cup",
+"start": "",
+"end": "",
+"course_ids": [],
+"town": "Lincoln",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0211",
+"name": "PGA REACH Nebraska Pro-Am",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0074"
+],
+"town": "Omaha",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Pro-Am",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0212",
+"name": "Pierce 9-9-9 (canceled)",
+"start": "",
+"end": "",
+"course_ids": [],
+"town": "Pierce",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD",
+"Canceled"
+]
+},
+{
+"id": "NE-0213",
+"name": "Plainview Open",
+"start": "",
+"end": "",
+"course_ids": [],
+"town": "Plainview",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0214",
+"name": "Scott's Tourney (Lake Maloney)",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0101"
+],
+"town": "North Platte",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0215",
+"name": "Tatanka Golf Club Pro-Am",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0171"
+],
+"town": "Niobrara",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Pro-Am",
+"PGA Section",
+"Date TBD"
+]
+},
+{
+"id": "NE-0216",
+"name": "The Weber",
+"start": "",
+"end": "",
+"course_ids": [
+"C-NE-0066"
+],
+"town": "Friend",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+},
+{
+"id": "NE-0217",
+"name": "Wayne Open",
+"start": "",
+"end": "",
+"course_ids": [],
+"town": "Wayne",
+"team_size": null,
+"fee": null,
+"fee_per": "",
+"tags": [
+"Date TBD"
+]
+}
+]
